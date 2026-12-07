@@ -2,6 +2,10 @@
 
 # Laravel Go SavvyCal
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-savvycal?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-savvycal/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-savvycal/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-savvycal/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-savvycal?style=flat-square)](LICENSE.md)
+
 SavvyCal API client for [Laravel for Go](https://go.laravel.com): account, scheduling links (CRUD, duplicate, toggle, slots), events (list, create, cancel) and webhooks.
 
 Go port of [jeffersongoncalves/laravel-savvycal](https://github.com/jeffersongoncalves/laravel-savvycal). A refused call is a `*savvycal.APIError` with the status, the body's `message` (or `error`) and the whole body.
